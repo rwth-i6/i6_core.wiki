@@ -13,3 +13,8 @@ Add a custom interpreter for correct Python package paths:
 4. Click on the pen to rename the interpreter to e.g. <project_name>
 5. Click on the folder symbol and add the `recipe` folder in your setup to the paths
 6. If Sisyphus is not installed in the env, also add the `sisyphus` folder inside the `sisyphus` repository to the path
+
+Alternatively:
+
+Right-click the directories such as `recipe`, `sisyphus` etc which should be root source directories to become root source directories.
+Then PyCharm treats them as being in the paths (`sys.path`).
