@@ -1,10 +1,12 @@
 Some tweaks can be applied to use PyCharm more comfortably with Sisyphus setup folders.
 
  - Disable some folders from the indexing:
+
   1. go to Settings -> Project <project_name> -> Project Structure
   2. Select (if existing, if not yet repeat later) "alias", "output", "work" and click on "Exclude"
 
  - Add a custom interpreter for correct Python package paths:
+
   1. go to Settings -> Project <project_name> -> Project Interpreter
   2. Select top bar or gear symbol and click on "show all"
   3. Click on the plus and add the python interpreter (even if it already exists) that you want to use
