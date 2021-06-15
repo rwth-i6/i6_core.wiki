@@ -5,14 +5,18 @@ Disable some folders from the indexing:
 1. Go to Settings -> Project <project_name> -> Project Structure
 2. Select (if existing, if not yet repeat later) "alias", "output", "work" and click on "Exclude"
 
-Add a custom interpreter for correct Python package paths:
+Make "recipe" a source folder:
+
+1. On the project overview, right click on the "recipe" folder
+2. Select "Mark Directory as" -> "Source Folder"
+
+Add a custom interpreter for correct Python package paths (if e.g. Sisyphus is not part of the env):
  
 1. Go to Settings -> Project <project_name> -> Project Interpreter
 2. Select top bar or gear symbol and click on "show all"
 3. Click on the plus and add the python interpreter (even if it already exists) that you want to use
 4. Click on the pen to rename the interpreter to e.g. <project_name>
-5. Click on the folder symbol and add the `recipe` folder in your setup to the paths
-6. If Sisyphus is not installed in the env, also add the `sisyphus` folder inside the `sisyphus` repository to the path
+5. Add the `sisyphus` folder inside the `sisyphus` repository to the path
 
 Alternatively:
 
